@@ -1,0 +1,12 @@
+{
+  "rows_raw": 54969,
+  "env_labels_fixed": 536,
+  "duplicates_removed": 219,
+  "missing_cost_rows": 178,
+  "credit_rows": 15,
+  "negative_cost_non_credit": 0,
+  "date_min": "2025-12-01",
+  "date_max": "2026-11-30",
+  "rows_clean": 54750,
+  "untagged_cost_share": 0.0455
+}
